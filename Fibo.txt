@@ -1,0 +1,280 @@
+fibo(0) = 0 = 0 = 0 
+naive fibo: 9.5367431640625e-07 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 1.049041748046875e-05 sec
+
+fibo(1) = 1 = 1 = 1 
+naive fibo: 9.5367431640625e-07 sec
+cached naive fibo: 7.152557373046875e-07 sec
+non-recursive fibo: 9.298324584960938e-06 sec
+
+fibo(2) = 1 = 1 = 1 
+naive fibo: 1.9073486328125e-06 sec
+cached naive fibo: 7.152557373046875e-07 sec
+non-recursive fibo: 9.059906005859375e-06 sec
+
+fibo(3) = 2 = 2 = 2 
+naive fibo: 1.430511474609375e-06 sec
+cached naive fibo: 9.5367431640625e-07 sec
+non-recursive fibo: 1.0013580322265625e-05 sec
+
+fibo(4) = 3 = 3 = 3 
+naive fibo: 1.6689300537109375e-06 sec
+cached naive fibo: 7.152557373046875e-07 sec
+non-recursive fibo: 1.0013580322265625e-05 sec
+
+fibo(5) = 5 = 5 = 5 
+naive fibo: 1.9073486328125e-06 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 1.049041748046875e-05 sec
+
+fibo(6) = 8 = 8 = 8 
+naive fibo: 2.86102294921875e-06 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 1.0251998901367188e-05 sec
+
+fibo(7) = 13 = 13 = 13 
+naive fibo: 3.0994415283203125e-06 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 7.62939453125e-06 sec
+
+fibo(8) = 21 = 21 = 21 
+naive fibo: 4.5299530029296875e-06 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 6.67572021484375e-06 sec
+
+fibo(9) = 34 = 34 = 34 
+naive fibo: 6.9141387939453125e-06 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 6.9141387939453125e-06 sec
+
+fibo(10) = 55 = 55 = 55 
+naive fibo: 1.0967254638671875e-05 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 7.62939453125e-06 sec
+
+fibo(11) = 89 = 89 = 89 
+naive fibo: 1.7642974853515625e-05 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 7.152557373046875e-06 sec
+
+fibo(12) = 144 = 144 = 144 
+naive fibo: 2.8133392333984375e-05 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 6.67572021484375e-06 sec
+
+fibo(13) = 233 = 233 = 233 
+naive fibo: 4.553794860839844e-05 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 6.67572021484375e-06 sec
+
+fibo(14) = 377 = 377 = 377 
+naive fibo: 7.534027099609375e-05 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 6.9141387939453125e-06 sec
+
+fibo(15) = 610 = 610 = 610 
+naive fibo: 0.00011849403381347656 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 7.152557373046875e-06 sec
+
+fibo(16) = 987 = 987 = 987 
+naive fibo: 0.00019168853759765625 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 7.152557373046875e-06 sec
+
+fibo(17) = 1597 = 1597 = 1597 
+naive fibo: 0.0003135204315185547 sec
+cached naive fibo: 2.384185791015625e-07 sec
+non-recursive fibo: 7.62939453125e-06 sec
+
+fibo(18) = 2584 = 2584 = 2584 
+naive fibo: 0.0005013942718505859 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 8.106231689453125e-06 sec
+
+fibo(19) = 4181 = 4181 = 4181 
+naive fibo: 0.0008225440979003906 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 1.0013580322265625e-05 sec
+
+fibo(20) = 6765 = 6765 = 6765 
+naive fibo: 0.0013246536254882812 sec
+cached naive fibo: 7.152557373046875e-07 sec
+non-recursive fibo: 1.2636184692382812e-05 sec
+
+fibo(21) = 10946 = 10946 = 10946 
+naive fibo: 0.002122163772583008 sec
+cached naive fibo: 4.76837158203125e-07 sec
+non-recursive fibo: 1.4066696166992188e-05 sec
+
+fibo(22) = 17711 = 17711 = 17711 
+naive fibo: 0.003442049026489258 sec
+cached naive fibo: 7.152557373046875e-07 sec
+non-recursive fibo: 1.52587890625e-05 sec
+
+fibo(23) = 28657 = 28657 = 28657 
+naive fibo: 0.00557255744934082 sec
+cached naive fibo: 1.430511474609375e-06 sec
+non-recursive fibo: 1.9311904907226562e-05 sec
+
+fibo(24) = 46368 = 46368 = 46368 
+naive fibo: 0.009006977081298828 sec
+cached naive fibo: 1.430511474609375e-06 sec
+non-recursive fibo: 2.002716064453125e-05 sec
+
+fibo(25) = 75025 = 75025 = 75025 
+naive fibo: 0.014749765396118164 sec
+cached naive fibo: 2.1457672119140625e-06 sec
+non-recursive fibo: 2.5510787963867188e-05 sec
+
+fibo(26) = 121393 = 121393 = 121393 
+naive fibo: 0.02373051643371582 sec
+cached naive fibo: 2.6226043701171875e-06 sec
+non-recursive fibo: 2.7894973754882812e-05 sec
+
+fibo(27) = 196418 = 196418 = 196418 
+naive fibo: 0.03910398483276367 sec
+cached naive fibo: 2.384185791015625e-06 sec
+non-recursive fibo: 2.47955322265625e-05 sec
+
+fibo(28) = 317811 = 317811 = 317811 
+naive fibo: 0.062493085861206055 sec
+cached naive fibo: 2.6226043701171875e-06 sec
+non-recursive fibo: 2.5272369384765625e-05 sec
+
+fibo(29) = 514229 = 514229 = 514229 
+naive fibo: 0.1015467643737793 sec
+cached naive fibo: 1.6689300537109375e-06 sec
+non-recursive fibo: 2.5510787963867188e-05 sec
+
+fibo(30) = 832040 = 832040 = 832040 
+naive fibo: 0.1637098789215088 sec
+cached naive fibo: 2.384185791015625e-06 sec
+non-recursive fibo: 2.6702880859375e-05 sec
+
+fibo(31) = 1346269 = 1346269 = 1346269 
+naive fibo: 0.2654275894165039 sec
+cached naive fibo: 2.1457672119140625e-06 sec
+non-recursive fibo: 2.5272369384765625e-05 sec
+
+fibo(32) = 2178309 = 2178309 = 2178309 
+naive fibo: 0.4291715621948242 sec
+cached naive fibo: 2.1457672119140625e-06 sec
+non-recursive fibo: 2.5272369384765625e-05 sec
+
+fibo(33) = 3524578 = 3524578 = 3524578 
+naive fibo: 0.7142431735992432 sec
+cached naive fibo: 2.6226043701171875e-06 sec
+non-recursive fibo: 2.5272369384765625e-05 sec
+
+fibo(34) = 5702887 = 5702887 = 5702887 
+naive fibo: 1.1192896366119385 sec
+cached naive fibo: 2.384185791015625e-06 sec
+non-recursive fibo: 2.4080276489257812e-05 sec
+
+fibo(35) = 9227465 = 9227465 = 9227465 
+naive fibo: 1.8076245784759521 sec
+cached naive fibo: 1.9073486328125e-06 sec
+non-recursive fibo: 2.6941299438476562e-05 sec
+
+fibo(36) = 14930352 = 14930352 = 14930352 
+naive fibo: 2.9497873783111572 sec
+cached naive fibo: 2.384185791015625e-06 sec
+non-recursive fibo: 2.8848648071289062e-05 sec
+
+fibo(37) = 24157817 = 24157817 = 24157817 
+naive fibo: 4.747119903564453 sec
+cached naive fibo: 1.1444091796875e-05 sec
+non-recursive fibo: 2.86102294921875e-05 sec
+
+fibo(38) = 39088169 = 39088169 = 39088169 
+naive fibo: 7.65842080116272 sec
+cached naive fibo: 2.384185791015625e-06 sec
+non-recursive fibo: 3.0279159545898438e-05 sec
+
+fibo(39) = 63245986 = 63245986 = 63245986 
+naive fibo: 12.826044797897339 sec
+cached naive fibo: 2.6226043701171875e-06 sec
+non-recursive fibo: 3.0994415283203125e-05 sec
+
+fibo(40) = 102334155 = 102334155 = 102334155 
+naive fibo: 20.316863775253296 sec
+cached naive fibo: 3.337860107421875e-06 sec
+non-recursive fibo: 3.552436828613281e-05 sec
+
+fibo(41) = 165580141 = 165580141 = 165580141 
+naive fibo: 32.83603382110596 sec
+cached naive fibo: 2.6226043701171875e-06 sec
+non-recursive fibo: 3.123283386230469e-05 sec
+
+fibo(42) = 267914296 = 267914296 = 267914296 
+naive fibo: 52.54866027832031 sec
+cached naive fibo: 2.86102294921875e-06 sec
+non-recursive fibo: 3.2901763916015625e-05 sec
+
+fibo(43) = 433494437 = 433494437 = 433494437 
+naive fibo: 84.97548723220825 sec
+cached naive fibo: 3.0994415283203125e-06 sec
+non-recursive fibo: 3.814697265625e-05 sec
+
+fibo(44) = 701408733 = 701408733 = 701408733 
+naive fibo: 137.81710529327393 sec
+cached naive fibo: 4.5299530029296875e-06 sec
+non-recursive fibo: 3.790855407714844e-05 sec
+
+fibo(45) = 1134903170 = 1134903170 = 1134903170 
+naive fibo: 231.99363327026367 sec
+cached naive fibo: 3.814697265625e-06 sec
+non-recursive fibo: 4.1961669921875e-05 sec
+
+fibo(46) = 1836311903 = 1836311903 = 1836311903 
+naive fibo: 379.35794043540955 sec
+cached naive fibo: 5.9604644775390625e-06 sec
+non-recursive fibo: 4.935264587402344e-05 sec
+
+fibo(47) = 2971215073 = 2971215073 = 2971215073 
+naive fibo: 617.1063919067383 sec
+cached naive fibo: 6.67572021484375e-06 sec
+non-recursive fibo: 5.555152893066406e-05 sec
+
+fibo(48) = 4807526976 = 4807526976 = 4807526976 
+naive fibo: 991.846981048584 sec
+cached naive fibo: 6.198883056640625e-06 sec
+non-recursive fibo: 4.982948303222656e-05 sec
+
+fibo(49) = 7778742049 = 7778742049 = 7778742049 
+naive fibo: 1608.7445435523987 sec
+cached naive fibo: 5.9604644775390625e-06 sec
+non-recursive fibo: 4.9591064453125e-05 sec
+
+fibo(50) = 12586269025 = 12586269025 = 12586269025 
+naive fibo: 2648.756567955017 sec
+cached naive fibo: 6.67572021484375e-06 sec
+non-recursive fibo: 5.0067901611328125e-05 sec
+
+fibo(51) = 20365011074 = 20365011074 = 20365011074 
+naive fibo: 4139.45311331749 sec
+cached naive fibo: 6.198883056640625e-06 sec
+non-recursive fibo: 4.982948303222656e-05 sec
+
+fibo(52) = 32951280099 = 32951280099 = 32951280099 
+naive fibo: 6426.96484208107 sec
+cached naive fibo: 0.00011610984802246094 sec
+non-recursive fibo: 0.0003085136413574219 sec
+
+fibo(53) = 53316291173 = 53316291173 = 53316291173 
+naive fibo: 10489.218913555145 sec
+cached naive fibo: 0.00012230873107910156 sec
+non-recursive fibo: 0.0003025531768798828 sec
+
+fibo(54) = 86267571272 = 86267571272 = 86267571272 
+naive fibo: 17669.32358956337 sec
+cached naive fibo: 0.00011682510375976562 sec
+non-recursive fibo: 0.0003116130828857422 sec
+
+fibo(55) = 139583862445 = 139583862445 = 139583862445 
+naive fibo: 27669.31302857399 sec
+cached naive fibo: 0.00012564659118652344 sec
+non-recursive fibo: 0.00030040740966796875 sec
+
